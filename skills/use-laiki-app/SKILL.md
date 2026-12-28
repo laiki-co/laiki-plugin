@@ -17,10 +17,11 @@ Use this guide for app questions. `search` and `execute` discover and run agent 
 ## Dashboards, people and events
 
 - Delete: **Dashboards → dashboard ⋮ → Delete dashboard**; widget: **Edit layout → right-click widget → Delete widget**; segment: **Settings → Segments → segment ⋮ → Delete segment**.
-- Open a dashboard. **Share** offers **Export PDF**, **Export image**, and **Send by email**. The view controls also offer **TV mode** when available, refresh and **Edit layout**. These are user actions in the app; don't promise scheduled email delivery.
+- Tabs (admins): right-click a **People**/**Events** tab (phone: hold) → **Delete tab** (segment stays), **Edit tab** or **Move left/right**.
+- Open a dashboard. **Share** offers **Export PDF**, **Export image**, and **Send by email**. The view controls also offer **TV mode** when available, refresh and **Edit layout**. User actions in the app; don't promise scheduled email delivery.
 - Dashboard list actions include favorite and duplicate; editing depends on access, and deletion requires the owner or an admin. Only the owner or an admin can change privacy in dashboard edit. **Edit layout → Add widget** creates a widget; in layout edit mode, right-click a widget to edit, duplicate or delete it.
-- **People** lists people; open a person to see details, identities and activity. Admins can delete a person from the detail or select and delete several people. **Events** lists events; open an event for details. Admins can delete one event or select and delete several; deletion requires confirmation.
-- **Settings → Segments** opens segments. Open a segment → **View people** → download icon (**Export CSV**), limited to 1,000 people. The editor can import or export segment rules. Saving a segment requires at least one active rule. Segment menus and the edit page offer deletion. People and event views also have segment tabs.
+- **People** lists people; open a person to see details, identities and activity. Admins can delete a person from the detail or select and delete several people. **Events** lists events; open an event for details. Admins can delete one or several events, with confirmation.
+- **Settings → Segments** → open a segment → **View people** → download icon (**Export CSV**): everyone in the list; keep Laiki open until it is done. The editor imports and exports segment rules. Saving a segment requires at least one active rule.
 
 ## Organization settings
 

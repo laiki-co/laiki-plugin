@@ -3,27 +3,27 @@
   "skills": [
     {
       "name": "analyze-marketing-performance",
-      "treeSha256": "60dcc2ab389e3c9ce0d8715ab0532dbfd5b6fad33ff2a4069de2c5fe8370ff81"
+      "treeSha256": "64c5627d89c089993ebe1078609da906bb45ca82af073fbca0eaa2170b14cecc"
     },
     {
       "name": "build-laiki-dashboard",
-      "treeSha256": "b6e95bbbb2f2e9ab94ee72f090f9df447f0715b5770214c6f8625b2338dc25ed"
+      "treeSha256": "079a6885e2f112fdc8795b52483926f7534acc51d545d8ff985098c0b9722f14"
     },
     {
       "name": "build-laiki-segment",
-      "treeSha256": "fa991ab5cc06d7d663f6be14319285279d30b450d03d395ceff64e1a14e1930e"
+      "treeSha256": "7e23bac85dfdec371117978543a6e4d4ffd35627ba035c4da5995255543b0536"
     },
     {
       "name": "build-laiki-workflow",
-      "treeSha256": "b9b0aa6a97bf1254d5732bc9b604f04084c3bd8942fe24855ca4789d6a5aa122"
+      "treeSha256": "5731771be9b836b3ff6c285c30680267c294d6dc1614d02261ed2728f81d2be1"
     },
     {
       "name": "debug-laiki-workflow",
-      "treeSha256": "3fd54a2577fa200d22aee02aac018532837da654c5234e3812f904e9245be4d5"
+      "treeSha256": "0aa41c8985a05586a64b648e14c68e9c3827b66cb7b6bc98708d19d746c9a324"
     },
     {
       "name": "use-laiki-app",
-      "treeSha256": "19efaff779875e852c2ada361bbc77393b1b711e8a809249f5a9774684a6bd8b"
+      "treeSha256": "dd42156dcb059acc25c4fcb0290315f3300981f06c14d891a49081d08f12a32f"
     }
   ]
 }
