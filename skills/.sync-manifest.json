@@ -7,15 +7,15 @@
     },
     {
       "name": "build-laiki-dashboard",
-      "treeSha256": "079a6885e2f112fdc8795b52483926f7534acc51d545d8ff985098c0b9722f14"
+      "treeSha256": "e7f14a06a9f68acee919711ad6ae11351ca1b2d7f0bada3c15f0e40a60df5b85"
     },
     {
       "name": "build-laiki-segment",
-      "treeSha256": "7e23bac85dfdec371117978543a6e4d4ffd35627ba035c4da5995255543b0536"
+      "treeSha256": "5daab548fcf5a624a2ed6db9faa4c2504d55e9a2df0bf8dd8ecb2162e1dda935"
     },
     {
       "name": "build-laiki-workflow",
-      "treeSha256": "5731771be9b836b3ff6c285c30680267c294d6dc1614d02261ed2728f81d2be1"
+      "treeSha256": "bdd101a9c2fc7731215d26c2a5c513628ac020613b1fba1d60bbd7679b90c7b2"
     },
     {
       "name": "debug-laiki-workflow",
@@ -23,7 +23,7 @@
     },
     {
       "name": "use-laiki-app",
-      "treeSha256": "dd42156dcb059acc25c4fcb0290315f3300981f06c14d891a49081d08f12a32f"
+      "treeSha256": "3aaaec1482229e6c9e0cff1940a619560a83c6bc5b790860de8d84d5e9f5bfac"
     }
   ]
 }
