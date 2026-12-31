@@ -6,7 +6,7 @@ compatibility: Requires a Laiki MCP connection exposing search, execute and repo
 
 # Use the Laiki app
 
-Use this guide for app questions. `search` and `execute` discover and run agent operations; a UI action is not automatically an agent operation. `report_missing_capability` reports a missing MCP capability. Never ask for a person's verification code or credentials.
+`search` and `execute` discover and run operations; UI actions aren't operations by default. `report_missing_capability` reports missing capabilities. Never ask for verification codes or credentials.
 
 ## Navigate
 
@@ -19,7 +19,7 @@ Use this guide for app questions. `search` and `execute` discover and run agent 
 - Delete: **Dashboards → dashboard ⋮ → Delete dashboard**; widget: **Edit layout → right-click widget → Delete widget**; segment: **Settings → Segments → segment ⋮ → Delete segment**.
 - Tabs (admins): right-click a **People**/**Events** tab (phone: hold) → **Delete tab** (segment stays), **Edit tab** or **Move left/right**.
 - Open a dashboard. **Share** offers **Export PDF**, **Export image**, and **Send by email**. The view controls also offer **TV mode** when available, refresh and **Edit layout**. App actions; don't promise scheduled email delivery.
-- Goals: only one-series number/line/area/bar, per day/week/month/quarter; edit: **Goal**.
+- Goals: one-series number/line/area/bar; **Goal**, then every day/week/month/quarter. **Show running total** adds up the days, with a forecast.
 - Dashboard list actions include favorite and duplicate; editing depends on access, and deletion requires the owner or an admin. Only the owner or an admin can change privacy in dashboard edit. **Edit layout → Add widget** creates a widget; in layout edit mode, right-click a widget to edit, duplicate or delete it.
 - **People** lists people; open a person to see details, identities and activity. Admins can delete a person from the detail or select and delete several people. **Events** lists events; open an event for details. Admins can delete one or several events, with confirmation.
 - **Settings → Segments** → segment → **Test rules** → **View people** → download icon (**Export CSV**): everyone in the list; keep Laiki open until done. Long lists are downloaded there. The editor imports/exports segment rules. Saving requires an active rule.
