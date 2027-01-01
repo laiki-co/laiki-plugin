@@ -27,6 +27,8 @@ Start from the person's question. If they name a chart, make that one; when anot
 - Shares of one total, up to six parts: `pie-chart`. More parts, or several numbers per channel or campaign: `table-aggregated`, sorted by the number that decides.
 - Who they are: `records-table`. People ranked or with a number each: `table-aggregated` by name and email, sorted by that number; `records-table` cannot rank. On track: a goal. Explanation: `markdown`.
 
+Asked to compare with the previous period: `dataConfig.comparison:{enabled:true,type:"previous-period"}`, as on a counter, for a line, area or bar with one series, stacked bars or a pie; never with a goal.
+
 Rates, costs per result and averages do not add up: never in a pie or stacked bars. In one chart, numbers of the same unit share a scale and only two units fit: when one number is far bigger, or for a third unit, make another chart.
 
 One question per widget; the title says what it measures, without the period. On a dashboard: key numbers first, then change over time, then tables. Leave out what nobody asked for or a number already there. At the end say in one sentence what the person can now see.

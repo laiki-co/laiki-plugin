@@ -7,7 +7,7 @@
     },
     {
       "name": "build-laiki-dashboard",
-      "treeSha256": "150880d5e2cbab27c8912e773204c5d2f4f786823344838fa1abbde19916a4db"
+      "treeSha256": "148c845ddc888c221cf9bb9432a550b30cc90a9a9d404d10c641403f214372e3"
     },
     {
       "name": "build-laiki-segment",
@@ -23,7 +23,7 @@
     },
     {
       "name": "use-laiki-app",
-      "treeSha256": "5f3934ba518241318ee6affa9762355e49f1b1a58211d57226e28e4567722ef2"
+      "treeSha256": "a117bf91024f0757536221cfb0c27507869ae50750325d2c95856564a2bf3cd9"
     }
   ]
 }
