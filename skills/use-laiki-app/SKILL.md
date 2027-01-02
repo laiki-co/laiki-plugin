@@ -30,7 +30,7 @@ These Settings pages show to organization admins. Do not suggest bypassing an ad
 
 - Delete: **Workflows → workflow ⋮ → Delete workflow**; **Custom fields → open field → ⋮ → Delete custom field**; **Context → open document → ⋮ → Delete document**; **Connections → open connection → Delete connection**.
 
-- **General**: organization details and organization deletion.
+- **General**: details (`update_organization`), logo, deletion.
 - **Members**: admins can invite people, change roles and remove members or invitations. The assignable roles are Admin and Member.
 - **Billing**: event usage, billing information, payments and payment history; choose, change or cancel a subscription plan.
 - **Audit log**: inspect organization audit activity.
